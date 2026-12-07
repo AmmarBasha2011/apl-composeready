@@ -1,0 +1,20 @@
+{
+  "name": "composeready",
+  "package": "composeready",
+  "version": "1.0.0",
+  "title": "مكتبة composeready — مكتبة composeready للغة APL للغة APL",
+  "description": "مكتبة composeready للغة APL. كلمات عربية للغة APL تلف حزمة composeready.",
+  "entry": "composeready_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "composeready"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "composeready"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-composeready"
+}
