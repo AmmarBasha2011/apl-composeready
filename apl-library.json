@@ -3,7 +3,7 @@
  "package": "composeready",
  "version": "1.0.0",
  "title": "مكتبة composeready للغة APL",
- "description": "مكتبة composeready للغة APL. كلمات عربية للغة APL تلف حزمة composeready.",
+ "description": "فحص المضيف قبل docker compose up بأسماء عربية: المنافذ، والربط بالملفات، وGPU.",
  "entry": "composeready_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
